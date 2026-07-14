@@ -1,0 +1,33 @@
+# Terraform working directories and state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform variable files that commonly contain secrets
+*.tfvars
+*.tfvars.json
+
+# Azure local project artifacts
+.azure/
+
+# Local scratch and downloaded tools
+.tmp/
+.tools/
+
+# Environment and local config
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store

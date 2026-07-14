@@ -1,0 +1,1 @@
+Read the baseline-microsoft-foundry.svg file and create the baseline Terraform script using the information provided in the SVG file. The script should include the necessary resources, variables, and configurations to replicate the infrastructure depicted in the SVG. Ensure that all components are properly defined and linked according to best practices for Terraform.
